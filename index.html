@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramya | QA Automation Engineer</title>
+    <meta name="description" content="Ramya's professional portfolio - QA Engineer with 7 years of experience in web and mobile testing and automation.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #243047;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14243e;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #70b7ff;
+        }
+
+        .hero {
+            background: #14243e;
+            color: white;
+            padding: 100px 8%;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            color: #78baff;
+            font-size: 25px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            color: #d5deeb;
+            margin-bottom: 28px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #3185df;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #2168b5;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: #14243e;
+            margin-bottom: 25px;
+        }
+
+        .about, .project, .skill-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(20,36,62,0.06);
+        }
+
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card h3, .project h3 {
+            color: #2168b5;
+            margin-bottom: 12px;
+        }
+
+        .skill-card ul {
+            padding-left: 20px;
+        }
+
+        .project p {
+            margin-bottom: 12px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e8f2ff;
+            color: #2168b5;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin: 5px 4px 0 0;
+            font-size: 13px;
+        }
+
+        .contact {
+            background: #14243e;
+            color: white;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact a {
+            color: #78baff;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #0d192c;
+            color: #c5d0df;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .hero {
+                padding: 65px 8%;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero h2 {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Ramya.</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Hi, I'm Ramya</h1>
+
+        <h2>QA Automation Engineer</h2>
+
+        <p>
+            Quality Assurance professional with 7 years of experience
+            in manual web and mobile application testing.
+            Currently expanding my expertise in test automation using
+            Playwright, JavaScript and API testing.
+            Passionate about software quality, test automation
+            and delivering reliable applications.
+        </p>
+
+        <a href="#projects" class="button">Explore My Projects</a>
+    </div>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+            <p>
+                I am a QA professional with 7 years of experience
+                in manual testing of web and mobile applications.
+                My experience includes functional testing,
+                regression testing, test case design,
+                defect reporting and end-to-end validation.
+            </p>
+
+            <br>
+
+            <p>
+                I am currently strengthening my automation skills
+                with Playwright and JavaScript, along with API
+                testing using Postman and REST API concepts.
+                I enjoy learning new technologies and building
+                practical automation frameworks.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Manual Testing</h3>
+                <ul>
+                    <li>Functional Testing</li>
+                    <li>Regression Testing</li>
+                    <li>Smoke Testing</li>
+                    <li>Sanity Testing</li>
+                    <li>Test Case Design</li>
+                    <li>Defect Management</li>
+                    <li>Web & Mobile Testing</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>UI Automation</h3>
+                <ul>
+                    <li>Playwright</li>
+                    <li>JavaScript</li>
+                    <li>Page Object Model</li>
+                    <li>Data-Driven Testing</li>
+                    <li>Test Automation</li>
+                    <li>Selenium with Java</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>API Testing</h3>
+                <ul>
+                    <li>Postman</li>
+                    <li>REST API Testing</li>
+                    <li>HTTP Methods</li>
+                    <li>JSON Validation</li>
+                    <li>JWT Authentication Concepts</li>
+                    <li>RestAssured</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Frameworks & Tools</h3>
+                <ul>
+                    <li>BDD Cucumber</li>
+                    <li>TestNG</li>
+                    <li>Maven</li>
+                    <li>Git & GitHub</li>
+                    <li>VS Code</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="about">
+            <h3>Quality Assurance Engineer</h3>
+            <p><strong>7 Years of Experience</strong></p>
+
+            <br>
+
+            <ul style="padding-left: 20px;">
+                <li>Experience in manual testing of web and mobile applications.</li>
+                <li>Understanding functional requirements and preparing test scenarios.</li>
+                <li>Executing test cases and reporting defects.</li>
+                <li>Performing regression, functional and end-to-end testing.</li>
+                <li>Collaborating with development and QA teams to improve product quality.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Automation Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project">
+                <h3>E-Commerce Automation Framework</h3>
+
+                <p>
+                    Personal Playwright automation project
+                    focused on automating an e-commerce application
+                    using JavaScript.
+                </p>
+
+                <p><strong>Key areas:</strong></p>
+
+                <ul style="padding-left: 20px;">
+                    <li>Page Object Model (POM)</li>
+                    <li>Login and inventory validation</li>
+                    <li>Data-driven testing</li>
+                    <li>Cart functionality</li>
+                    <li>Reusable page methods</li>
+                    <li>Authentication and storage state</li>
+                </ul>
+
+                <div>
+                    <span class="tag">Playwright</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">POM</span>
+                </div>
+
+                <p><strong>Status:</strong> In Progress</p>
+            </div>
+
+            <div class="project">
+                <h3>API Testing Practice</h3>
+
+                <p>
+                    Hands-on practice focused on REST API testing,
+                    request and response validation,
+                    authentication and API workflows.
+                </p>
+
+                <div>
+                    <span class="tag">Postman</span>
+                    <span class="tag">REST API</span>
+                    <span class="tag">JSON</span>
+                </div>
+
+                <p><strong>Status:</strong> Learning & Practice</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p>
+            I'm interested in QA Automation and SDET opportunities.
+            Feel free to connect with me.
+        </p>
+
+        <br>
+
+        <p>Email: <a href="mailto:ramyathangaraja1198@gmail.com">ramyathangaraja1198@gmail.com</a></p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/ramya-t-sdet" target="_blank">
+                github.com/ramya-t-sdet
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Ramya | QA Automation Engineer</p>
+        <p>Designed with passion for software quality.</p>
+    </footer>
+
+</body>
+</html>
